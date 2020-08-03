@@ -45,6 +45,8 @@ Cada escrito contará, también, con un contador de visitas las veces que fue le
 
 El autor puede puede elegir una opción en la cual su escrito sea público tanto para gente registrada en la plataforma, como también para gente que no lo está, permitiendo así que quienes quieran difundir sus trabajos puedan hacerlo con mayor facilidad.
 
+Los escritos cuentan con un apartado donde podremos ver el seguimiento de sus stats, donde aparecen graficos con el crecimientos de las visitas y los favs, tambien graficos con informacion de los lectores como edades y su sexo.
+
 ## Visibilidad de escritos:
 * **Privado:** Sólo el autor tiene acceso. Útil para guardar borradores no finalizados.
 * **Público:** Todo el mundo tiene acceso, sea o no usuario de la plataforma.
