@@ -60,6 +60,7 @@ Estará disponible una barra de búsqueda para encontrar publicaciones con térm
 ## Grupos
 Se contará con la posibilidad de crear grupos (a los cuales pensamos llamar “clubes de lectura”) estos grupos serán usado con gente que tiene intereses en común para hablar de x autor o tema, los grupos contarán con uno o varios administradores (usuario creador, y gente a quien le haya dado permisos) que podrán autogestionar cosas como quien entra y sale o eliminar publicaciones y comentarios dentro del mismo grupo.
 
+## Motivación
 La **motivación principal** que mueve nuestro proyecto es que la comunidad de lectores y escritores tenga una relación más estrecha y activa, como así también incentivar a amantes de la literatura a crear y descubrir nuevos proyectos y artistas.
 
 # Alternativas online
