@@ -35,8 +35,8 @@ Un usuario podrá “seguir” a otro para mantenerse al tanto de sus nuevos esc
 
 ## Rangos
 Se estipula un sistema de rangos basado en la cantidad y calidad de las acciones del usuario. Por ejemplo:
-Una vez alcanzadas las 100 reviews de diferentes libros votadas positivamente, el usuario llega al rango de “Crítico compulsivo”.
-Una vez alcanzados los 5 escritos publicados, el usuario llega al rango de “Escritor aficionado”.
+* Una vez alcanzadas las 100 reviews de diferentes libros votadas positivamente, el usuario llega al rango de “Crítico compulsivo”.
+* Una vez alcanzados los 5 escritos publicados, el usuario llega al rango de “Escritor aficionado”.
 
 ## Escritos
 Son publicados por usuarios registrados. Todos pueden producir sus escritos dentro de la plataforma, con posibilidad de elegir quiénes pueden visualizarlo. Es posible colocarles "tags" para clasificarlos, y los lectores pueden indicar si les gustó con un botón de "Fav". 
