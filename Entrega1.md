@@ -57,7 +57,7 @@ Al momento del registro de un usuario, este puede indicar ciertos intereses en f
 
 Tenemos pensada la posibilidad de poder cambiar estos filtros en cualquier momento y de manera simple, para así facilitar la búsqueda y exploración de contenido.
 
-Estará disponible una barra de búsqueda para encontrar publicaciones con términos específicos.
+Estará disponible una barra de búsqueda para encontrar publicaciones o términos específicos.
 
 ## Grupos
 Se contará con la posibilidad de crear grupos (a los cuales pensamos llamar “clubes de lectura”) estos grupos serán usado con gente que tiene intereses en común para hablar de x autor o tema, los grupos contarán con uno o varios administradores (usuario creador, y gente a quien le haya dado permisos) que podrán autogestionar cosas como quien entra y sale o eliminar publicaciones y comentarios dentro del mismo grupo.
