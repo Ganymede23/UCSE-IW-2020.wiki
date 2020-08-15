@@ -38,6 +38,13 @@ Se estipula un sistema de rangos basado en la cantidad y calidad de las acciones
 * Una vez alcanzadas las 100 reviews de diferentes libros votadas positivamente, el usuario llega al rango de “Crítico compulsivo”.
 * Una vez alcanzados los 5 escritos publicados, el usuario llega al rango de “Escritor aficionado”.
 
+## Moderadores
+Los moderadores son usuarios "modelo" que ya poseen toda una trayectoria y son reconocidos en la plataforma. Alcanzan este puesto al ser seleccionados por un Administrador. Tiene la capacidad de:
+* Enviar escritos a revisión.
+* Eliminar escritos.
+* Suspender usuarios (impide publicar escritos, comentar y votar por cierto tiempo) .
+* Baneo permanente de usuarios.
+
 ## Escritos
 Son publicados por usuarios registrados. Todos pueden producir sus escritos dentro de la plataforma, con posibilidad de elegir quiénes pueden visualizarlo. Es posible colocarles "tags" para clasificarlos, y los lectores pueden indicar si les gustó con un botón de "Fav". 
 
@@ -92,6 +99,7 @@ Sitio para lectores, donde puedes crear listas de libros, reseñar los mismos, t
 ### Desventajas
 * Gran parte de la comunidad solo habla ingles y esto puede ser una barrera para muchos.
 * El diseño y estilo de la página si bien es funcional, necesita un lavado de cara, para que sea más intuitivo y fácil de controlar.
+* Al estar asociada con amazon tiene cierto tinte comercial en sus recomendaciones y contenido.
 
 ## Redes sociales
 En la actualidad dentro de las redes sociales se posibilita a cualquier individuo poder hablar/opinar/cuestionar sobre cualquier tema, incluido los libros. somos totalmente conscientes de la posibilidad de existencia de grupos de (por ejemplo) Facebook que se asemeje a un club de lectura, o donde las personas sencillamente compartan su opinión sobre determinados libros.
@@ -156,6 +164,7 @@ Si bien los grupos de lectura no son los más numeroso o lo más común, estos e
 * **Escritores:** Personas registradas que principalmente se dedican a generar contenido en la plataforma.
 * **Casuales:** Personas registradas que ingresan casualmente, ya sea por un tema de lectura particular, o en búsqueda de información acerca de un libro en la wiki.
 * **Reviewers:** Personas registradas que principalmente se dedican a realizar reviews o críticas sobre libros en la wiki.
+* **Moderadores:** Personas registradas en la página, con una considerable trayectoria en ella y conocimiento sobre la materia. Son nombrados por Administradores y se ocupan de mantener el orden dentro del sitio.
 
 ## Perfiles de usuarios
 
@@ -167,7 +176,7 @@ Si bien los grupos de lectura no son los más numeroso o lo más común, estos e
 * Estado civil: Casada
 * Intereses: Poesía y cuentos tradicionales.
 * Se registró para leer y votar escritos.
-* Se conecta desde su notebook o computadora de escritorio.
+* Se conecta desde su notebook o computadora de escritorio. Sus conocimientos en el manejo de tecnología se limitan a la ofimática básica. Uso de editor de textos, hoja de cálculo y navegador web.
 
 ### Alfredo Canales
 * Edad: 48
@@ -176,7 +185,7 @@ Si bien los grupos de lectura no son los más numeroso o lo más común, estos e
 * Ocupación: Empleado administrativo
 * Intereses: Lector experimentado
 * Busca investigar sobre libros y dar reviews sobre los mismos.
-* Se conecta desde su smartphone o tablet.
+* Se conecta desde su smartphone o tablet. Por su trabajo es relativamente experimentado en el manejo de la tecnología, con conocimientos avanzados de paquete Office y experiencia con trámites online.
 
 ### Juan Cruz Bastida
 * Edad: 17
@@ -185,12 +194,15 @@ Si bien los grupos de lectura no son los más numeroso o lo más común, estos e
 * Ocupación: Estudiante secundario
 * Intereses: Escritor entusiasta de ciencia ficción.
 * Busca publicar sus escritos.
-* Se conecta desde su notebook.
+* Se conecta desde su notebook. Experimentado en el uso de computadoras y dispositivos moviles. Domina Windows desde hace bastante tiempo y maneja Linux con cierta frecuencia también. Disfruta de videojuegos de manera regular y navega en Internet varias horas por día. 
 
 # Escenarios de uso
-* Un usuario casual en busca de una review de un libro: este tipo de usuario generalmente no se logea en nuestro sistema. Comienza el camino entrando en el sitio y buscando el libro en el cuál está interesado. El sistema entonces busca en la base de datos dicho libro (o una lista de libros cuyo título se le parezca) y muestra tanto los detalles técnicos del mismo como así también las ‘mejores’ reviews y links directos de compra. El usuario entonces puede revisar todos estos datos relacionados al libro y evaluarlo por sí mismo.
+* Un **usuario casual** en busca de una review de un libro: este tipo de usuario generalmente no se logea en nuestro sistema. Comienza el camino entrando en el sitio y buscando el libro en el cuál está interesado. El sistema entonces busca en la base de datos dicho libro (o una lista de libros cuyo título se le parezca) y muestra tanto los detalles técnicos del mismo como así también las ‘mejores’ reviews y links directos de compra. El usuario entonces puede revisar todos estos datos relacionados al libro y evaluarlo por sí mismo.
 
-* Un usuario con una cuenta en nuestro sitio/app la cual utiliza para distenderse leyendo historias cortas de lectores a los que sigue, este usuario se clasificaria como lector, su uso del sitio seria más bien pasivo, ya que se dedicaria a leer el material que otros publican, seguir y suscribirse a aquellos usuarios que mas lo entretengan o llamen su atención, en su home aparecerian escritos de las personas que sigue´y de generos que le interesen segn sus escritos ya leidos. 
+* Un usuario con una cuenta en nuestro sitio/app la cual utiliza para distenderse leyendo historias cortas de lectores a los que sigue, este usuario se clasificaría como lector, su uso del sitio sería más bien pasivo, ya que se dedicaría a leer el material que otros publican, seguir y suscribirse a aquellos usuarios que más lo entretengan o llamen su atención, en su home aparecerán escritos de las personas que sigue y de géneros que le interesen según sus escritos ya leídos.
 
-* Un usuario con una cuenta en nuestro sitio la cual utiliza para publicar sus escritos (escritor), esta persona tiene gran interés por tener un espacio fácil de manejar que le permita compartir lo que hace con más gente, ya sean conocidos suyos, o gente en el sitio que pueda estar interesado en leerlo. Usa el sitio para escribir borradores de sus ideas y luego publicarlas; también le interesa mirar estadísticas sobre sus trabajos para conocer a su público y saber hacia donde puede enfocar lo que hace para atraer nuevos lectores a los que pueda gustarle su trabajo. Llegado cierto punto este usuario podria estar interesado en monetizar su contenido a través de suscripciones otorgando contenido extra a sus seguidores mas fieles, quienes pagarán por dichas suscripciones.
+* Un usuario con una cuenta en nuestro sitio la cual utiliza para publicar sus escritos **(escritor)**, esta persona tiene gran interés por tener un espacio fácil de manejar que le permita compartir lo que hace con más gente, ya sean conocidos suyos, o gente en el sitio que pueda estar interesado en leerlo. Usa el sitio para escribir borradores de sus ideas y luego publicarlas; también le interesa mirar estadísticas sobre sus trabajos para conocer a su público y saber hacia dónde puede enfocar lo que hace para atraer nuevos lectores a los que pueda gustarle su trabajo. Llegado cierto punto este usuario podría estar interesado en monetizar su contenido a través de suscripciones otorgando contenido extra a sus seguidores más fieles, quienes pagarán por dichas suscripciones.
 
+* **El usuario reviewer** es un lector dedicado y conocedor de todo tipos de libros y géneros, usa el sitio para escribir reviews detalladas y con mirada crítica. Trata de esforzarse para darle a la comunidad una buena opinión personal que sirva como guía para otros usuarios, y al mismo tiempo obtener una buena puntuación en sus análisis. Le interesa más que nada encontrar libros nuevos que sean de su agrado para poder encargarse de leerlos y analizarlos luego, también le interesa interactuar con otros reviewers comentando otros análisis y respondiendo dudas sobre los suyos. 
+
+* **Un moderador** tiene la posibilidad y deber de controlar el orden del sitio. Puede poner escritos en estado de revisión o estado eliminado, eliminar comentarios que incumplan normas, reviews que contengan alto contenido de spoilers sin ningún tipo de aviso de antemano. También puede banear usuarios quitándole permisos ya sea de manera temporal o permanente. 
