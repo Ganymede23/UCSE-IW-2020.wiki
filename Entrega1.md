@@ -59,6 +59,12 @@ Los escritos cuentan con un apartado donde podremos ver el seguimiento de sus st
 * **Público:** Todo el mundo tiene acceso, sea o no usuario de la plataforma.
 * **Suscriptores:** Sólo los suscriptores del autor tienen acceso al mismo.  
 
+## Contador de visitas:
+Cuando un usuario comience a leer un escrito contará con una barra de progreso, que se llenará a medida que “scrollee” mientras lee, cuando esta se llena más del 50% se le aumentará el contador de visitas.
+
+##Límite de caracteresÑ
+La idea inicial es que el sitio de espacio a autores que quieran compartir  historias cortas, poemas, canciones, cuentos, escritos, etc. dejando de lado la posibilidad de que un usuario pueda escribir una novela como tal en el sitio, esto implica que existirá un límite de caracteres (aunque bastante generoso) para poder dar margen de escribir historias si así lo desea el escritor, pero no la de escribir una novela o un libro como tal.
+
 ## Home
 Al momento del registro de un usuario, este puede indicar ciertos intereses en forma de tags o categorías, los cuales serán utilizados como base de partida para el contenido que se muestra en la home. Luego, una vez comience a seguir a otros usuarios, el contenido posteado por ellos comenzará a aparecer también.
 
