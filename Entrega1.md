@@ -62,7 +62,7 @@ Los escritos cuentan con un apartado donde podremos ver el seguimiento de sus st
 ## Contador de visitas:
 Cuando un usuario comience a leer un escrito contará con una barra de progreso, que se llenará a medida que “scrollee” mientras lee, cuando esta se llena más del 50% se le aumentará el contador de visitas.
 
-##Límite de caracteres:
+## Límite de caracteres:
 La idea inicial es que el sitio de espacio a autores que quieran compartir  historias cortas, poemas, canciones, cuentos, escritos, etc. dejando de lado la posibilidad de que un usuario pueda escribir una novela como tal en el sitio, esto implica que existirá un límite de caracteres (aunque bastante generoso) para poder dar margen de escribir historias si así lo desea el escritor, pero no la de escribir una novela o un libro como tal.
 
 ## Home
