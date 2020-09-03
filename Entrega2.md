@@ -5,7 +5,7 @@
   * **Password:** marozzo223
 
 # Flujo de estados de usuarios
-![](https://i.imgur.com/G8ETJ9d.png)
+![](https://i.imgur.com/mnY4oZK.png)
 
 # Flujo de páginas de registración y activación de usuarios
 ![](https://i.imgur.com/QIQSVNO.png)
