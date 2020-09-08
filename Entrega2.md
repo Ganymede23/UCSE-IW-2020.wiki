@@ -8,5 +8,5 @@
 ![](https://i.imgur.com/mnY4oZK.png)
 
 # Flujo de páginas de registración y activación de usuarios
-![](https://i.imgur.com/uqH5Ijg.png)
+![](https://i.imgur.com/N8NHIa5.png)
 
