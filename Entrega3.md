@@ -7,9 +7,8 @@ Para mayor comodidad: [link al .svg](https://gist.githubusercontent.com/Kicillof
 
 ![](https://i.imgur.com/woP6696.png)
 
-**Aclaraciones**
+**Aclaracion**
 * Este flujo de estados es el propuesto en un principio. Actualmente, solo se encuentran implementados 2 (dos) estados: borrador y publicado.
-* El paso de publicado hacia borrador todavía es un WIP.
 
 # Flujo de páginas
-**PENDIENTE**
+![](https://i.imgur.com/wmwc7L5.png)
