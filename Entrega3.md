@@ -10,5 +10,5 @@ Para mayor comodidad: [link al .svg](https://gist.githubusercontent.com/Kicillof
 **Aclaracion**
 * Este flujo de estados es el propuesto en un principio. Actualmente, solo se encuentran implementados 2 (dos) estados: borrador y publicado.
 
-# Flujo de páginas
-![](https://i.imgur.com/wmwc7L5.png)
+# Flujo de páginas de escritos
+![](https://i.imgur.com/gLdWVmd.png)
